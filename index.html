@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Could Servis</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+font-family:'Poppins', sans-serif;
+background:#F4F8FC;
+margin:0;
+}
+
+.header{
+background:#0A2540;
+color:white;
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+font-size:22px;
+font-weight:bold;
+}
+
+.logo-icon{
+font-size:26px;
+}
+
+/* HERO */
+.hero{
+background:linear-gradient(135deg,#0066CC,#0099FF);
+color:white;
+padding:50px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:32px;
+}
+
+/* SECCIONES */
+.section{
+padding:25px;
+max-width:1000px;
+margin:auto;
+}
+
+/* SOBRE */
+.about{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* SERVICIOS */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card i{
+font-size:30px;
+color:#0066CC;
+margin-bottom:10px;
+}
+
+/* FORM */
+.form-box{
+background:white;
+margin:20px auto;
+padding:20px;
+border-radius:12px;
+max-width:600px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0066CC;
+color:white;
+padding:14px;
+border:none;
+width:100%;
+border-radius:8px;
+font-weight:bold;
+}
+
+/* MENSAJE */
+#success{
+display:none;
+background:#d4edda;
+color:#155724;
+padding:15px;
+margin:15px auto;
+border-radius:10px;
+text-align:center;
+max-width:600px;
+}
+
+/* CTA */
+.cta{
+background:linear-gradient(135deg,#0066CC,#0099FF);
+color:white;
+text-align:center;
+padding:25px;
+margin:20px;
+border-radius:12px;
+}
+
+.cta button{
+margin-bottom:10px;
+}
+
+/* RESEÑAS */
+.reviews{
+display:grid;
+gap:10px;
+margin-top:20px;
+}
+
+.review{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+font-size:14px;
+}
+
+/* FLOAT */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:16px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+<i class="fas fa-snowflake logo-icon"></i>
+<i class="fas fa-tools logo-icon"></i>
+Could Servis
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<h2>Servicio Técnico Profesional en Barranquilla</h2>
+<p>Más de 15 años ofreciendo soluciones rápidas y confiables</p>
+</div>
+
+<!-- SOBRE -->
+<div class="section">
+<div class="about">
+<h3>Sobre Nosotros</h3>
+<p>
+Contamos con más de <b>15 años de experiencia</b> en servicios técnicos especializados. 
+Brindamos soluciones rápidas, seguras y duraderas con atención profesional.
+</p>
+</div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="section">
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-bolt"></i>
+<b>Electricidad</b>
+<p>Puntos eléctricos, cortos y cableado profesional.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-snowflake"></i>
+<b>Aire Acondicionado</b>
+<p>Instalación, mantenimiento y reparación.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-temperature-low"></i>
+<b>Neveras</b>
+<p>Gas, compresores y fallas de enfriamiento.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-tshirt"></i>
+<b>Lavadoras</b>
+<p>Drenaje, centrifugado y sistemas electrónicos.</p>
+</div>
+
+</div>
+</div>
+
+<!-- MENSAJE -->
+<div id="success">✅ Solicitud enviada correctamente</div>
+
+<!-- FORM -->
+<div class="form-box">
+
+<form id="form">
+<input type="text" name="Nombre" placeholder="Nombre" required>
+<input type="tel" name="Telefono" placeholder="Teléfono" required>
+
+<select name="Servicio" required>
+<option value="">Servicio</option>
+<option>Electricidad</option>
+<option>Aire</option>
+<option>Nevera</option>
+<option>Lavadora</option>
+</select>
+
+<textarea name="Mensaje" placeholder="Describe el problema"></textarea>
+
+<button type="submit">Enviar Solicitud</button>
+</form>
+
+</div>
+
+<!-- CTA -->
+<div class="cta">
+<h4>¿Necesitas atención inmediata?</h4>
+
+<a href="https://wa.me/573014270170">
+<button style="background:#25D366;">📲 WhatsApp</button>
+</a>
+
+<a href="tel:3014270170">
+<button style="background:#0A2540;">📞 Llamar</button>
+</a>
+
+</div>
+
+<!-- RESEÑAS AL FINAL -->
+<div class="section">
+<h3>Reseñas de Clientes</h3>
+
+<div class="reviews">
+<div class="review">⭐⭐⭐⭐⭐ Excelente servicio, muy rápidos y profesionales.</div>
+<div class="review">⭐⭐⭐⭐⭐ Me arreglaron el aire el mismo día, recomendados.</div>
+<div class="review">⭐⭐⭐⭐⭐ Muy responsables y buen precio.</div>
+</div>
+</div>
+
+<a href="https://wa.me/573014270170" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+const form = document.getElementById("form");
+
+form.addEventListener("submit", function(e){
+e.preventDefault();
+
+fetch("https://formsubmit.co/ajax/juandi172022@gmail.com", {
+method: "POST",
+headers: {
+'Content-Type': 'application/json',
+'Accept': 'application/json'
+},
+body: JSON.stringify({
+Nombre: form.Nombre.value,
+Telefono: form.Telefono.value,
+Servicio: form.Servicio.value,
+Mensaje: form.Mensaje.value
+})
+})
+.then(response => response.json())
+.then(data => {
+document.getElementById("success").style.display="block";
+form.reset();
+})
+.catch(error => {
+alert("Error al enviar");
+});
+});
+</script>
+
+</body>
+</html>
